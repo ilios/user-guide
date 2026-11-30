@@ -37,8 +37,6 @@ After clicking as shown above, detailed information pertaining to this school ap
 
 The top part of the screen is shown below. The field maintenance areas that are out of view below the details shown are ...
 
-* **Session Types**
-* **Learning Material Attributes**
 * **Session Attributes**
 * **Emails**
 * **Institutional Information**

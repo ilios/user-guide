@@ -10,7 +10,10 @@ To create or edit a program, a user must have full edit privileges. First, acces
 
 ## Program Attributes
 
-* **Name:** Up to 200 characters in length. Click on the name to edit it.
+**entered upon program creation**
+* **Title:** Name of the program - up to 200 characters in length. Click to edit once entered. 
+
+**entered after program creation**
 * **Short Title:** (abbreviation) - Up to 10 characters in length. Click on the "Click to edit" label or existing short name hyperlink to edit this.
 * **Duration:** May be between 1 and 10 years - denotes how long the program runs.
 

@@ -6,7 +6,7 @@ This model allows for the greatest flexibility among institutions to manage prog
 
 To create or edit a program, a user must have full edit privileges. First, access the Programs screen by selecting Programs from the Ilios menu.
 
-![click Programs from the Ilios menu](../images/programs/README/open_programs.png)
+![open programs](../images/programs/README/open_programs.png)
 
 ## Program Attributes
 

@@ -1,12 +1,12 @@
 # Competency Map Download
 
-It is easy enough to download the Competency Mapping for any specified Program Year within your school. To do this, simply click as shown below. This is available from the Programs tab.
+It is easy enough to download the competency mapping for any specified Program Year within your school. To do this, simply click as shown below. This is available from the Programs tab.
 
 ## Expand Program Year Objectives
 
-It is necessary to expand the Objectives as shown below in order to download the Competency Map.
+It is necessary to expand the objectives as shown below in order to access the Competency Map download functionality.
 
-![click to expand](../images/programs/competency_map_download/click_to_expand.png)
+![click to view objective details](../images/programs/competency_map_download/click_to_view_objective_details.png)
 
 ## Download Competency Map
 

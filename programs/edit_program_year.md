@@ -14,7 +14,7 @@ For this example, and in order to show more detail in upcoming steps, Matriculat
 
 ![select program year](../images/programs/program_years/select_program_year.png)
 
-Here is the resulting display after selecting "Class of 2025" as the Program Year. Editing a Program Year means utilizing the navigation shown below. 
+Here is the resulting display after selecting "Class of 2025" as the Program Year. Editing a Program Year entails utilizing the navigation shown below. 
 
 ![program year detail](../images/programs/program_years/program_year_detail.png)
 

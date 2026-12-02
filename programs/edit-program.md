@@ -61,7 +61,7 @@ Program directors can make changes to any course or session that takes place wit
 
 ![click to manage](../images/programs/edit_program/click_to_manage.png)
 
-After clicking as shown above, the screen allows for the searching and selecting of any Ilios user to be added as program director (Leadership).
+After clicking as shown above, the screen allows for the searching and selecting of any Ilios user to be added as a program director (Leadership).
 
 ![select to add to leadership](../images/programs/edit_program/select_to_add_to_leadership.png)
 

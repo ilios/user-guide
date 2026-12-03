@@ -1,8 +1,8 @@
 # Edit Program Year
 
-There are many things that can edited for any given Program Year. Since Program Years can be rolled over, you can roll Program Year over and then make additional changes to the newly created Program Year. The options are detailed below.
+There are many things that can edited for any program year. Since Program Years can be rolled over, you can roll Program Year over and then make additional changes to the newly created Program Year. The options are detailed below.
 
-To start with, navigate to Programs and select a Program. In this case, "Doctor of Medicine - BRIDGES" has been selected.
+To start with, navigate to "Programs" and select a program. In this case, "Doctor of Medicine - BRIDGES" has been selected.
 
 ## View Program Detail
 

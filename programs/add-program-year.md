@@ -31,7 +31,7 @@ Matriculation Year and Cohort title will be assigned automatically to the values
 
 ## Save New Program Year
 
-Save when done by clicking the "Done" button as shown below.
+Save by clicking the "Done" button as shown below.
 
 ![click to save](../images/programs/program_years/click_to_save.png)
 

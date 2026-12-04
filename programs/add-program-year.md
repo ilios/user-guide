@@ -37,7 +37,7 @@ Save by clicking the "Done" button as shown below.
 
 ![program year added](../images/programs/program_years/program_year_added.png)
 
-A count is provided for each of the initial program year attributes - even if this count is zero records as shown in "Terms" above. Click on the provided link (under Matriculation Year) to further modify the Program Year. 
+A count is provided for each of the initial program year attributes - even if this count is zero records as shown in "Terms" above. Click on the provided link (under Matriculation Year) to further modify any available program year. 
 
 **NOTE**: A new cohort is automatically created with the creation of a new Program Year. The Matriculation Year matches the Academic Year chosen during the creation of the Program Year. The Cohort is named by its expected year of graduation, which is determined by the length (in years) of the Program.
 

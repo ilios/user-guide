@@ -39,7 +39,7 @@ Save by clicking the "Done" button as shown below.
 
 Indicators (yellow triangle icons) are provided when Program Year information has not been entered. Where you might expect to see a zero, you will see this icon instead. Click on the provided link (under Matriculation Year) to further modify the Program Year. The following Program Year Attributes can be edited.
 
-**NOTE**: A new Cohort is automatically created with the creation of a new Program Year. The Matriculation Year matches the Academic Year chosen during the creation of the Program Year. The Cohort is named by its expected year of Graduation, which is determined by the length (in Years) of the Program.
+**NOTE**: A new cohort is automatically created with the creation of a new Program Year. The Matriculation Year matches the Academic Year chosen during the creation of the Program Year. The Cohort is named by its expected year of graduation, which is determined by the length (in years) of the Program.
 
 ## Attributes
 

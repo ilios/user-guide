@@ -40,7 +40,7 @@ Any Ilios user can be added to perform the role of program year director. After 
 
 ![manage leadership](../images/programs/program_years/manage_leadership.png)
 
-It has been determined that the Ilios user "Ann Rachel Greene" should be added to Leadership (as a Director) for the Class of 2025 cohort / program year. The partial search string entered, "ann rac", is sufficiiently narrow to return four records. 
+It has been determined that Ilios user "Ann Rachel Greene" should be added to Leadership (as a Director) for the Class of 2025 cohort / program year. The partial search string entered, "ann rac", is sufficiiently narrow to return four records. 
 
 ![perform search](../images/programs/program_years/perform_search.png)
 

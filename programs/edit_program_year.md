@@ -36,7 +36,7 @@ After clicking as shown above, the 4 directors are listed. From here, you can ma
 
 ### Search for Leadership
 
-Any Ilios user can be added to the role of program year director. After clicking "Manage Leadership", the sceeen appears similar to what is shown below.
+Any Ilios user can be added to perform the role of program year director. After clicking "Manage Leadership", the sceeen appears similar to what is shown below.
 
 ![manage leadership](../images/programs/program_years/manage_leadership.png)
 

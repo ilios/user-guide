@@ -20,12 +20,14 @@ In the screen shot below, two courses have been chosen.
 
 ## Options
 
-Currently (as of December 2025), we are offering four options for report output. More will be offered soon. 
+Currently (as of December 2026), we are offering six options for report output. More will be offered soon. 
 
-1.  Session Objectives 
-2.  Session Offerings
-3.  Learner Groups
-4.  Instructional Time
+1. Course Competencies
+2. Instructional Time
+3. Learner Groups
+4. Session Objectives
+5. Session Offerings
+6. Tagged Terms
 
 The available buttons perform the actions of copying a shareable link to a generated report or running the report for the current user.
 

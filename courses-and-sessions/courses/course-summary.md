@@ -1,6 +1,6 @@
 # Course Print Summary
 
-The Course Print Summary provides a complete view of a Course: all details for all sessions. It is available via the “Print Course Summary” link in the details panel for any course displayed in Courses and Sessions. The course print summary loads a view of the entire course in a web page.
+The Course Print Summary provides a complete view of a Course: all details for all sessions. It is available via the “Print Summary” link in the upper portion of any course displayed in Courses and Sessions. The course print summary loads a view of the entire course in a web page.
 
 ![print summary button](../../images/course_summary/print_summary_button.png)
 

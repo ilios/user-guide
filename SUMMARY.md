@@ -104,7 +104,7 @@
 * [Programs](programs/README.md)
   * [Add New Program](programs/add-new-program.md)
   * [Edit Program](programs/edit-program.md)
-  * [Program Years](programs/add-program-year.md)
+  * [Program Years](programs/program_years.md)
     * [Edit Program Year](programs/edit_program_year.md)
     * [Competency Map Download](programs/competency-map-download.md)
     * [Objectives Maintenance](programs/objectives_maintenance.md)

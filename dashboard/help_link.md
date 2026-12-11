@@ -16,7 +16,7 @@ At the top of the Dashbaord or actually any screen in Ilios is a link to take th
 A new browser tab will open up routing the user to the following page - the start of this very guide. The Ilios session still is active in the previous browser tab.
 
 <figure>
-  <img src="../images/dashboard/user_guide_root.png" alt="user guide displayed">
+  <img src="../images/dashboard/user_guide_displayed.png" alt="user guide displayed">
   <figcaption>
       <p>user guide displayed</p>
   </figcaption>

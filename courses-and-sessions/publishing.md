@@ -47,9 +47,11 @@ In the **Course Level Only** workflow, the top-level (“course-level”) attrib
 
 ### Required Fields
 
-* Start Date (required)
-* End Date (required)
-* Associated Cohort (required)
+* Course Title 
+* Academic Year
+* Start Date 
+* End Date 
+* Associated Cohort 
 
 ### Optional Fields 
 

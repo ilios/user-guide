@@ -40,9 +40,9 @@ Clicking the Ilios Menu expander (or contractor if already expanded) reveals in 
 It is also evident that we are currently on the "Dashboard", due to the fact that the background shading has been applied. 
 
 <figure>
-  <img src="../images/dashboard/flyout_menu_expanded.png" alt="Flyout Menu Expanded">
+  <img src="../images/dashboard/flyout_menu_expanded.png" alt="flyout menu expanded">
   <figcaption>
-    <p>flyout menu - small view (expanded)</p>
+    <p>flyout menu expanded</p>
   </figcaption>
 </figure>
 
@@ -114,5 +114,3 @@ Over to the right of the screen is a "Help" link to this very same user guide. T
       <p>user guide link</p>
   </figcaption>
 </figure>
-
-

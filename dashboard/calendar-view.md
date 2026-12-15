@@ -31,13 +31,13 @@ After performing the click event shown above, the [event detail](https://iliospr
 
 Multiday Events (those that start and end on a different day) are displayed below the calendar. Below is an example of a Thanksgiving holiday break. This appears at the bottom of the Calendar in Week or Month view.
 
-![multi-day event displayed](../images/calendar_view_images/multi_day_event_example.png)
+![multi-day event example](../images/calendar_view_images/multi_day_event_example.png)
 
 ## Additional Details
 
 You can also hover over an event with your mouse to retrieve and display more details pertaining to that event without having to leave the Calendar.
 
-![mouse-over for details](../images/calendar_view_images/calendar_hover.png)
+![calendar hover](../images/calendar_view_images/calendar_hover.png)
 
 ## Color Coding
 
@@ -51,7 +51,7 @@ It is important to note that non-students Ilios users with advanced permissions 
 
 Icon indicating "Not Published" status: 
 
-![not published icon](../images/calendar_view_images/not_published.png)
+![not published icon](../images/calendar_view_images/not_published_icon.png)
 
 ![calendar tips](../images/calendar_view_images/calendar_tips.png)
 
@@ -59,7 +59,7 @@ Icon indicating "Not Published" status:
 
 The ability to access specific learning materials via the calendar feed uses a similar system. A unique and encrypted token or "pseudo-key" is created for each available item within your calendar feed, which allows you to directly access that file. This is a similar mechanism to that used by tools such as Google Drive, Dropbox, Box, and other cloud storage systems. The encrypted pseudo-key for a learning material or file may only be accessed via the secure calendar feed, which in turn may only be generated from within the secure access login of Ilios. Like any such token, and like the feed URL itself, this link to the learning materials is again like a password and should not be shared indiscriminately. The providing of file access to the calendar feed follows the same business rules as Ilios in general. But as with any materials provided to users, once downloaded or shared, it is up to the user to protect that material from misuse.
 
-See [Feed Options](https://iliosproject.gitbook.io/ilios-user-guide/dashboard/calendar-feed-options) for more details on setting this up.
+See [Calendar Feed Options](https://iliosproject.gitbook.io/ilios-user-guide/dashboard/calendar-feed-options) for more details on setting this up.
 
 ## Protected information (eg. PII, ePHI etc.)
 

@@ -44,11 +44,11 @@ These activity check boxes will retain their state for the current user wherever
 
 ## Objective Lists
 
-There are lists of objectives available here on the Event Detail screen which can be expanded (default for Session objective) or contracted (default for Course objectives). Both of these can be listed as grouped by Competencies (the initial setting) or by Priority. The ordering of these sorted by priority is set in Courses and Sessions. Competency listings are sorted ascending (A to Z) with the associated objectives listed grouped inside the Competencies. The sort order for [course objectives](https://iliosproject.gitbook.io/ilios-user-guide/courses-and-sessions/courses/course_objectives/sort-objectives) and [session objectives](https://iliosproject.gitbook.io/ilios-user-guide/courses-and-sessions/sessions/session_objectives/sort-objectives) can be specified as described in the links provided.
+There are lists of objectives available here on the Event Detail screen which can be expanded (default for Session objective) or contracted (default for Course objectives). Both of these can be listed as grouped by Competencies (the initial setting) or by Priority. The ordering of these sorted by priority is set in Courses and Sessions. Competency listings are sorted ascending (A to Z) with the associated objectives listed grouped inside the Competencies. The sort order for [course objectives](https://iliosproject.gitbook.io/ilios-user-guide/courses-and-sessions/courses/course_objectives/sort-objectives) and [session objectives](https://iliosproject.gitbook.io/ilios-user-guide/courses-and-sessions/sessions/session_objectives/sort-objectives) can be specified as described in the links provided. Sort order for Program Year objectives can also be specified in a similar manner.
 
 ### Default View
 
-The screen shot below shows a typical example of the screen's appearance upon a user initially clicking on a calendar event and opening up Event Detail in Ilios. The expansion / contraction arrow icons can be used to show or hide these details. The objective sort order / grouping is set in courses and sessions. Links to this are forthcoming.
+The screen shot below shows a typical example of the screen's appearance upon a user initially clicking on a calendar event and opening up Event Detail in Ilios. The expansion / contraction arrow icons can be used to show or hide these details. The objective sort order / grouping is set in courses and sessions. 
 
 ![default event detail view](../images/event_detail/default_event_detail_view.png)
 

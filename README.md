@@ -4,7 +4,7 @@ description: Ilios is a curriculum management platform for the Health Profession
 
 # Welcome to Ilios
 
-![Ilios](images/introduction/ilios_banner.png)
+![Ilios banner](images/introduction/ilios_banner.png)
 
 Welcome to the official Ilios User Guide. Feel free to bookmark this page and refer to it with any Ilios questions you may have. You can send any email inquiries [here](mailto:support@iliosproject.org).
 
@@ -12,7 +12,7 @@ Welcome to the official Ilios User Guide. Feel free to bookmark this page and re
 
 For an introduction to Ilios and to sign up for newsletters and announcements, click [here](https://www.iliosproject.org/about/). Once on that page, select "Status Reports" and then click "join our mailing list". A form will appear requiring that you enter your email address and first and last name. A confirmation email message will be sent to the email address entered. This is required to confirm your subscription. We highly recommend subscribing to get the latest news. Subscription options are shown below.
 
-![sign up for updates](images/introduction/subscription_options.png)
+![subscription options](images/introduction/subscription_options.png)
 
 # User Guide Search
 
@@ -35,7 +35,7 @@ Clicking on any value returned by performing a search will route you to that loc
 An example is shown below with navigation options included.
 
 <figure>
-  <img src="/images/introduction/user_guide_search_results.png" alt="navigation options - user guide search results">
+  <img src="/images/introduction/user_guide_search_results.png" alt="user guide search results">
   <figcaption>
       <p>user guide search results</p>
   </figcaption>
@@ -71,7 +71,7 @@ Breadcrumbs are available in the User Guide just as they are in many locations w
 
 In the following screenshot, I have navigated to the "Course Rollover" section of the guide, which is a sub page or chapter inside the "Courses" section, which in turn is a subsidiary of "Courses and Sessions". 
 
-![breadcrumbs](images/introduction/guide_breadcrumbs.png)
+![guide breadcrumbs](images/introduction/guide_breadcrumbs.png)
 
 Breadcrumbs explained ...
 
@@ -112,9 +112,9 @@ In this guide, if you wish to see any image in greater detail, simply click on t
 When you hover over any image, the "plus" icon will be presented. The mouse's pointer becomes the "plus" icon. This is shown below. Click anywhere on the original image to zoom in for a closer view.
 
 <figure>
-  <img src="/images/introduction/click_for_more.png" alt="click to zoom in">
+  <img src="/images/introduction/click_for_more.png" alt="click for more">
   <figcaption>
-      <p>click to zoom in</p>
+      <p>click for more</p>
   </figcaption>
 </figure>
 
@@ -123,9 +123,9 @@ When you hover over any image, the "plus" icon will be presented. The mouse's po
 This user guide (like Ilios itself) has a "home" button. You can be anywhere in the guide and get taken back to the beginning of the guide ([home](https://iliosproject.gitbook.io/ilios-user-guide)) by clicking the button shown below. 
 
 <figure>
-  <img src="/images/introduction/user_guide_home_button.png" alt="Home button - displayed">
+  <img src="/images/introduction/user_guide_home_button.png" alt="user guide home button">
   <figcaption>
-      <p>click to return to starting point in user guide (Home)</p>
+      <p>user guide home button</p>
   </figcaption>
 </figure>
 
@@ -168,7 +168,7 @@ Ilios is built explicitly on the concept of user-centric information, rather tha
 
 The Ilios workflow is based on a curriculum structure which incorporates several interconnected levels (displayed below starting with a school's highest level -- program):
 
-![interconnected](images/introduction/inter_connected.png)
+![interconnected](images/introduction/interconnected.png)
 
 * A deployment of Ilios may include multiple related schools or institutions.
 * Every school or institution creates and owns specific programs of study.

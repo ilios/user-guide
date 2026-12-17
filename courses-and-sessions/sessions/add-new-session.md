@@ -9,7 +9,7 @@ Click as shown below to start the process of adding a new [session](https://ilio
 
 After clicking as shown above (`first step`), the entry fields for the skeleton of a new session become enabled and visible. Enter the title and select the session type for the new session as shown below. The session type initially displayed is "Lecture". This is a common usage but should be changed here if not applicable. "Cancel" is available like always if you choose to back out of this operation.
 
-![add title and save](../../images/add_new_session/add_session_information.png)
+![add title and save](../../images/add_new_session/add_title_and_save.png)
 
 Once a session is saved by clicking the "Save" button shown above, 
 [offerings](https://iliosproject.gitbook.io/ilios-user-guide/courses-and-sessions/offerings) for that session can be added.

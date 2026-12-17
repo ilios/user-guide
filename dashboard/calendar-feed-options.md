@@ -63,11 +63,11 @@ Simply ...
 * From there, click on "Add Calendar" and then "From Internet"
 *   When the following box appears, paste in the URL copied in the previous step.
 
-    ![paste the calendar](../images/calendar_feed_options/calendar_paste_box.jpg)
+    ![paste the calendar](../images/calendar_feed_options/paste_the_calendar.jpg)
 * Click "OK" to add the Calendar feed.
 *   Once pasted and added, the following box appears.
 
-    ![confirm calendar](../images/calendar_feed_options/calendar_confirm.jpg)
+    ![confirm calendar](../images/calendar_feed_options/confirm_calendar.jpg)
 * Click "Yes".
 *   It appears as shown below.
 
@@ -76,7 +76,7 @@ Simply ...
 * Just right-click on the long, ugly name and rename it.
 *   The results of doing this are shown below.  In this example, it was renamed "UCSF Classes".
 
-    ![calendar renamed](../images/calendar_feed_options/calendar_renamed.jpg)
+![calendar renamed](../images/calendar_feed_options/calendar_renamed.jpg)
 
 ### Add Calendar to Office 365 Outlook
 
@@ -85,11 +85,11 @@ This will be demonstrated showing the web version of Outlook from the Microsoft 
 * Log in to the Office 365 Outlook web client
 * Click as shown below to start this process
 
-![process started](../images/calendar_feed_options/add_cal1.png)
+![process started](../images/calendar_feed_options/process_started.png)
 
 * Click to subscribe to the calendar from the web
 
-![subscribe from web](../images/calendar_feed_options/add_cal2.png)
+![subscribe from web](../images/calendar_feed_options/subscribe_from_web.png)
 
 * This next step assumes that you already have the .ics feed copied up to your clipboard. Do this if you have not done so already.
 * Paste the .ics feed into the provided field as shown below.
@@ -97,11 +97,11 @@ This will be demonstrated showing the web version of Outlook from the Microsoft 
 * Choose the location to place this newly created calendar.
 * Other options include selecting a color scheme or "charm", which didn't seem to have much of an effect during my testing or documentation so accepting the defaults might serve your needs. See screen shot below for details.
 
-![options](../images/calendar_feed_options/add_cal3.png)
+![options](../images/calendar_feed_options/options.png)
 
 * Once "Import" has been clicked and the process has been completed, close the modal window and your screen will appear something like the following ...
 
-![Dave's SOM schedule - now available](../images/calendar_feed_options/add_cal4.png)
+![schedule - now available](../images/calendar_feed_options/schedule_now_available.png)
 
 ### Add Calendar to Google Calendar
 

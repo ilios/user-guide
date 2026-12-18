@@ -115,7 +115,7 @@ Mousing over any of these icons will provide the current status. In the case of 
 
 ## Course Publication Status 
 
-The options for a course's publication status are "Not Published", "Scheduled", or "Published". The concept of publications also applies to sessions. Refer to [this sections](https://iliosproject.gitbook.io/ilios-user-guide/courses-and-sessions/publishing) for more details.
+The options for a course's publication status are "Not Published", "Scheduled", or "Published". The concept of publications also applies to sessions. Refer to [this section](https://iliosproject.gitbook.io/ilios-user-guide/courses-and-sessions/publishing) for more details.
 
 ![course publication status](../images/icons_explained/course_publication_status.png)
 

@@ -14,7 +14,7 @@ In this first screen shot, no filters have been applied. All courses are display
 
 In this second screen shot, a search string of “brai” has been entered and as a result, only one course gets returned.
 
-![course list - post filter](../../images/course_images/course_list_post_filter.png)
+![course list post-filter](../../images/course_images/course_list_post_filter.png)
 
 ## Course Summary Details
 

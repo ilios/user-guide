@@ -25,7 +25,7 @@ After clicking as shown above, the screen appears as shown below revealing the c
 
 ![click to manage](../images/schools/learning_material_attributes/click_to_manage.png)
 
-When the value of "Accessibility Required" has been set to "true" (checked), any user uploading a new learning material to Ilios will need to declare that the learning material object (file, link, or citation) has been certified to be accessibile to those who may have individual requirements for full access to the learning material itself.
+When the value of "Accessibility Required" has been set to "true" (checked), any user uploading a new learning material to Ilios will need to declare that the learning material object (file, link, or citation) has been certified to be accessibile to those who have access to view the learning material object anywhere in Ilios.
 
 ## Options Shown 
 

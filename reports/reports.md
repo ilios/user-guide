@@ -1,6 +1,8 @@
 # Reports
 
-Reports now live in their own distinct functional area rather than "My Reports" of yesteryear. This allows for better visibility of results as well as inclusion of data tables and legends.
+Reports are one of the high level options that can be selected from the Ilios flyout menu. Navigating to and opening the Reports screen is shown below in dark mode.
+
+![reports - selected from menu](../images/reports/reports_selected_from_menu.png)
 
 ## Starting Point 
 

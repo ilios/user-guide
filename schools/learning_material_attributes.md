@@ -25,7 +25,7 @@ After clicking as shown above, the screen appears as shown below revealing the c
 
 ![click to manage](../images/schools/learning_material_attributes/click_to_manage.png)
 
-When the value of "Accessibility Required" has been set to "true" (checked), any user uploading a new learning material to Ilios will need to declare that the learning material (file, link, or other) has been certified to be accessibile to those who may have individual requirements for full access to the learning material itself.
+When the value of "Accessibility Required" has been set to "true" (checked), any user uploading a new learning material to Ilios will need to declare that the learning material object (file, link, or citation) has been certified to be accessibile to those who may have individual requirements for full access to the learning material itself.
 
 ## Options Shown 
 
@@ -45,7 +45,7 @@ A field is provided for a link to be added to provide accessibility information 
 
 ## Learning Material Upload View
 
-If the reqirement has been set to specify that accessibility standards need to be met, when uploading a learning material to a course or session, the screen will appear as follows. 
+If the requirement has been set to specify that accessibility standards need to be met when uploading a learning material to a course or session, the screen will appear as follows. 
 
 This example is for a course level learning material and contains a sample URL entered - mouse-over will be provided for the link.
 

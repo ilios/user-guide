@@ -71,7 +71,32 @@ The two types of reports currently available contain the following fields includ
 
 The fields indicated are included in the output on the .csv download file. Each report has its own naming conventions. These are covered in each report's section below.
 
-# Session Objectives Report
+# Instructional Time Report
+
+## Results Summary 
+
+As shown below, the Results Summary for the Learner Groups report is shown below. This is displayed after selecting one or more courses and running the report. All other Curriculum Reports have similar outputs.
+
+The fields summarized are shown in the screen shot below.
+
+![instructional time results summary](../images/reports/curriculum_reports/instructional_time_results_summary.png)
+
+## File Name 
+
+The names of the file that will end up in the user's "Downloads" folder follows the following naming convention: 
+`instructional-time.csv` or `instructional-time(x).csv` where the value of "x" will increment by one with every new file created and saved in the downloaded file location.
+
+## Fields Included in Download
+
+* Course
+* Session
+* Session Type
+* Date (offering date)
+* Name (instructor name)
+* Minutes (offering duration)
+* Web Link (URL to session in courses and sessions)
+
+# Session Objectives 
 
 ## Results Summary
 
@@ -134,7 +159,7 @@ The names of the file that will end up in the user's "Downloads" folder follows 
 * Learner Groups - combined into one field and row per offering
 * Web Link - URL to session in courses and sessions
 
-# Learner Groups Report
+# Learner Groups 
 
 ## Results Summary 
 
@@ -166,27 +191,3 @@ The names of the file that will end up in the user's "Downloads" folder follows 
 * Learner Group
 * Web Link
 
-# Instructional Time Report
-
-## Results Summary 
-
-As shown below, the Results Summary for the Learner Groups report is shown below. This is displayed after selecting one or more courses and running the report. All other Curriculum Reports have similar outputs.
-
-The fields summarized are shown in the screen shot below.
-
-![instructional time results summary](../images/reports/curriculum_reports/instructional_time_results_summary.png)
-
-## File Name 
-
-The names of the file that will end up in the user's "Downloads" folder follows the following naming convention: 
-`instructional-time.csv` or `instructional-time(x).csv` where the value of "x" will increment by one with every new file created and saved in the downloaded file location.
-
-## Fields Included in Download
-
-* Course
-* Session
-* Session Type
-* Date (offering date)
-* Name (instructor name)
-* Minutes (offering duration)
-* Web Link (URL to session in courses and sessions)

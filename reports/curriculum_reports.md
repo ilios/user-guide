@@ -29,11 +29,11 @@ Currently (as of December 2026), we are offering six options for report output. 
 5. [Session Offerings](https://iliosproject.gitbook.io/ilios-user-guide/reports/curriculum_reports#session-offerings)
 6. Tagged Terms
 
+## Buttons Shown
+
 The available buttons perform the actions of copying a shareable link to a generated report or running the report for the current user.
 
 After the report gets run, a download button appears for the user to export the data (in .csv format) to a location of their choice.
-
-## Buttons Shown
 
 The "copy link" and "run report" buttons are shown below. Hopefully it is obvious in the "courses chosen" image above that these buttons are available at the upper right portion of the screen even though that image does not specifically indicate their existence.
 

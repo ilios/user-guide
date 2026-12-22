@@ -23,10 +23,10 @@ In the screen shot below, two courses have been chosen.
 Currently (as of December 2026), we are offering six options for report output. More will be offered soon. 
 
 1. Course Competencies
-2. Instructional Time
-3. Learner Groups
-4. Session Objectives
-5. Session Offerings
+2. [Instructional Time](https://iliosproject.gitbook.io/ilios-user-guide/reports/curriculum_reports#instructional-time)
+3. [Learner Groups](https://iliosproject.gitbook.io/ilios-user-guide/reports/curriculum_reports#learner-groups)
+4. [Session Objectives](https://iliosproject.gitbook.io/ilios-user-guide/reports/curriculum_reports#session-objectives)
+5. [Session Offerings](https://iliosproject.gitbook.io/ilios-user-guide/reports/curriculum_reports#session-offerings)
 6. Tagged Terms
 
 The available buttons perform the actions of copying a shareable link to a generated report or running the report for the current user.

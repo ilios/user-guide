@@ -96,6 +96,38 @@ The names of the file that will end up in the user's "Downloads" folder follows 
 * Minutes (offering duration)
 * Web Link (URL to session in courses and sessions)
 
+# Learner Groups 
+
+## Results Summary 
+
+As shown below, the Results Summary for the Learner Groups report is shown below. This is displayed after selecting one or more courses and running the report. All other Curriculum Reports have similar outputs.
+
+The fields summarized are ...
+
+* Course (listed with URL)
+* Year (listed)
+* Session (total count)
+* Offerings (total count)
+* Instructors (total count)
+* Learner Groups (total count)
+
+![learner groups results summary](../images/reports/curriculum_reports/learner_groups_results_summary.png)
+
+## File Name 
+
+The names of the file that will end up in the user's "Downloads" folder follows the following naming convention: 
+`learner-groups.csv` or `learner-groups(x).csv` where the value of "x" will increment by one with every new file created and saved in the downloaded file location.
+
+## Fields Included in Download
+
+* Course
+* Year
+* Session
+* First Offering
+* Instructors
+* Learner Group
+* Web Link
+
 # Session Objectives 
 
 ## Results Summary
@@ -159,35 +191,4 @@ The names of the file that will end up in the user's "Downloads" folder follows 
 * Learner Groups - combined into one field and row per offering
 * Web Link - URL to session in courses and sessions
 
-# Learner Groups 
-
-## Results Summary 
-
-As shown below, the Results Summary for the Learner Groups report is shown below. This is displayed after selecting one or more courses and running the report. All other Curriculum Reports have similar outputs.
-
-The fields summarized are ...
-
-* Course (listed with URL)
-* Year (listed)
-* Session (total count)
-* Offerings (total count)
-* Instructors (total count)
-* Learner Groups (total count)
-
-![learner groups results summary](../images/reports/curriculum_reports/learner_groups_results_summary.png)
-
-## File Name 
-
-The names of the file that will end up in the user's "Downloads" folder follows the following naming convention: 
-`learner-groups.csv` or `learner-groups(x).csv` where the value of "x" will increment by one with every new file created and saved in the downloaded file location.
-
-## Fields Included in Download
-
-* Course
-* Year
-* Session
-* First Offering
-* Instructors
-* Learner Group
-* Web Link
 

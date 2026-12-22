@@ -71,7 +71,7 @@ The two types of reports currently available contain the following fields includ
 
 The fields indicated are included in the output on the .csv download file. Each report has its own naming conventions. These are covered in each report's section below.
 
-# Instructional Time Report
+# Instructional Time
 
 ## Results Summary 
 

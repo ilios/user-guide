@@ -65,7 +65,7 @@ The URL is copied to the user's clipboard to be distrubted using whatever techni
 
 The Results Summary displays some informational summaries - rolled up data corresponding to the results of running the report. The downloaded .csv files, which can be opened and modified in Excel or other programs contains the detailed information at a much more granular level.
 
-The two types of reports currently available contain the following fields included in the downloaded .csv files. When finished reviewing and / or downloading data, click "Close" to return to Curriculum Reports to run another or navigate elsewhere. You can keep the same selection previously applied as far as courses are concerned or clear all values by clicking "Select All or None" twice (if some are selected) until the check box has been cleared of value.
+The reports currently available contain the following fields included in the downloaded .csv files. When finished reviewing and / or downloading data, click "Close" to return to Curriculum Reports to run another or navigate elsewhere. You can keep the same selection previously applied as far as courses are concerned or clear all values by clicking "Select All or None" twice (if some are selected) until the check box has been cleared of value.
 
 **NOTE:** One or more courses need to be selected before selecting one of the reports - the outputs of the downlaoded files are detailed below. The screen initially shows a rolled up summary of the information which is included in more detail in the download file.
 

@@ -18,7 +18,7 @@ In the screen shot below, two courses have been chosen.
 
 ![courses chosen](../images/reports/courses_chosen.png)
 
-## Options
+## Report Options
 
 Currently (as of December 2026), we are offering six options for report output. More will be offered soon. 
 
